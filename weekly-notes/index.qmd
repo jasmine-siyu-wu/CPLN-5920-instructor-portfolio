@@ -1,0 +1,18 @@
+---
+title: "Weekly Notes"
+description: "Learning notes and reflections from Public Policy Analytics."
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, date, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+Weekly notes documenting key concepts, analytical techniques,
+questions, and reflections from Public Policy Analytics
+(CPLN 5920 / MUSA 5080).
+
+New entries appear here automatically once you add
+a `.qmd` file to this folder and render your website.

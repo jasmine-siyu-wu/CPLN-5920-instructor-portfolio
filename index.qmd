@@ -1,0 +1,38 @@
+---
+title: "Home"
+---
+
+# YOUR NAME HERE {#welcome}
+
+<!-- CHANGE THIS: replace with your own name above -->
+
+Welcome to my portfolio for **CPLN 5920 / MUSA 5080: Public Policy Analytics** 
+at the University of Pennsylvania.
+
+This portfolio documents my weekly notes, course assignments, 
+and a final project applying data analysis to
+urban policy questions
+
+
+
+## About Me
+
+<!-- CHANGE THIS: two or three sentences about yourself -->
+
+I am a [YOUR PROGRAM] student at the University of Pennsylvania.
+My background is in [YOUR BACKGROUND], and my interests include
+[YOUR INTERESTS].
+
+
+## What You'll Find Here
+
+- **[Weekly Notes](weekly-notes/index.qmd)** — what I'm learning each week
+- **[Assignments](assignments/index.qmd)** — analyses completed for the course
+- **[About](about.qmd)** — more background and how to reach me
+
+## Get in Touch
+
+<!-- CHANGE THIS -->
+
+- Email: your-email@upenn.edu
+- GitHub: [@your-username](https://github.com/your-username)

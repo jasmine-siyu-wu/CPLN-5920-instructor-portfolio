@@ -1,0 +1,17 @@
+---
+title: "Assignments"
+description: "Applied data science and public policy analysis."
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+  fields: [title, date, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+Completed assignments for Public Policy Analytics
+(CPLN 5920 / MUSA 5080).
+
+New assignments appear here automatically once you add
+the `.qmd` file to this folder and render your website.
