@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Home",
+    "title": "Public Policy Analytics Portfolio",
     "section": "",
-    "text": "Welcome to my portfolio for CPLN 5920 / MUSA 5080: Public Policy Analytics at the University of Pennsylvania.\nThis portfolio documents my weekly notes, course assignments, and a final project applying data analysis to urban policy questions\n\n\n\nI am a [YOUR PROGRAM] student at the University of Pennsylvania. My background is in [YOUR BACKGROUND], and my interests include [YOUR INTERESTS].\n\n\n\n\nWeekly Notes — what I’m learning each week\nAssignments — analyses completed for the course\nAbout — more background and how to reach me\n\n\n\n\n\n\nEmail: your-email@upenn.edu\nGitHub: @your-username"
+    "text": "I’m Jasmine Siyu Wu, and this is my demonstration portfolio for Public Policy Analytics at the University of Pennsylvania.\nThroughout the semester, you will build your own portfolio documenting your learning, analytical work, and applications of data science to public policy. This website provides an example of what that process can look like."
   },
   {
     "objectID": "index.html#about-me",
@@ -16,16 +16,16 @@
   {
     "objectID": "index.html#what-youll-find-here",
     "href": "index.html#what-youll-find-here",
-    "title": "Home",
-    "section": "",
-    "text": "Weekly Notes — what I’m learning each week\nAssignments — analyses completed for the course\nAbout — more background and how to reach me"
+    "title": "Public Policy Analytics Portfolio",
+    "section": "What You’ll Find Here",
+    "text": "What You’ll Find Here\n\nWeekly Notes — what I’m learning each week\nAssignments — examples of analysis and data communication using R and Quarto\nAbout — more background and how to reach me"
   },
   {
     "objectID": "index.html#get-in-touch",
     "href": "index.html#get-in-touch",
-    "title": "Home",
-    "section": "",
-    "text": "Email: your-email@upenn.edu\nGitHub: @your-username"
+    "title": "Public Policy Analytics Portfolio",
+    "section": "Get in Touch",
+    "text": "Get in Touch\n\n\nEmail\nPersonal Website\nGitHub"
   },
   {
     "objectID": "weekly-notes/week-01.html",
@@ -74,7 +74,7 @@
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "Write a few paragraphs about yourself, your academic and professional background, your research interests, and what you hope to learn in this course."
+    "text": "I am a Ph.D. candidate in City and Regional Planning at the University of Pennsylvania, where I am also pursuing a master’s degree in Statistics and Data Science.\nMy research lies at the intersection of transportation planning, public health, and spatial data science."
   },
   {
     "objectID": "about.html#background",
@@ -95,7 +95,7 @@
     "href": "about.html#contact",
     "title": "About Me",
     "section": "Contact",
-    "text": "Contact\n\n\nEmail: your-email@upenn.edu\nGitHub: @your-username\nLinkedIn: Your profile"
+    "text": "Contact\n\nEmail: jsiyuwu@design.upenn.edu\nWebsite: My academic website\nOffice hours: See the course syllabus."
   },
   {
     "objectID": "assignments/index.html",
@@ -131,5 +131,33 @@
     "title": "About Me",
     "section": "Technical Skills",
     "text": "Technical Skills\n\n\nProgramming & Tools: R, Quarto, Git\nSpatial analysis: [Add as you learn]\nData: US Census / ACS via tidycensus"
+  },
+  {
+    "objectID": "about.html#hi-im-jasmine",
+    "href": "about.html#hi-im-jasmine",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a Ph.D. candidate in City and Regional Planning at the University of Pennsylvania, where I am also pursuing a master’s degree in Statistics and Data Science.\nMy research lies at the intersection of transportation planning, public health, and spatial data science."
+  },
+  {
+    "objectID": "about.html#my-background",
+    "href": "about.html#my-background",
+    "title": "About Me",
+    "section": "My Background",
+    "text": "My Background\nBefore beginning my Ph.D., I earned a bachelor’s degree in GeoDesign from the University of Southern California, minoring in Architecture, and a master’s degree in City Planning from Penn.\nI enjoy connecting statistical concepts to real-world policy questions, and I believe that learning data science is as much about asking good questions as it is about writing good code (which AI is also good at).\nOutside of research and teaching, I am huge fan of jigsaw puzzles (120+ completed), knitting, spending time with my dog Panda, and crime stories."
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Public Policy Analytics Portfolio",
+    "section": "",
+    "text": "I’m Jasmine Siyu Wu, and this is my demonstration portfolio for Public Policy Analytics at the University of Pennsylvania.\nThroughout the semester, you will build your own portfolio documenting your learning, analytical work, and applications of data science to public policy. This website provides an example of what that process can look like."
+  },
+  {
+    "objectID": "index.html#about-the-course",
+    "href": "index.html#about-the-course",
+    "title": "Public Policy Analytics Portfolio",
+    "section": "About the Course",
+    "text": "About the Course\nWe explore how spatial analysis, statistical modeling, and data science can inform public-sector decision-making, with particular attention to model performance, uncertainty, accountability, and equity."
   }
 ]

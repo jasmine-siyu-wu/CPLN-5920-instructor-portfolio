@@ -20,11 +20,11 @@ website:
         text: Sample Analyses
     right:
       - icon: github
-        href: https://github.com/jasmine-siyu-wu/MUSA-5080-instructor-portfolio
+        href: https://github.com/jasmine-siyu-wu/CPLN-5920-instructor-portfolio
 
 format:
   html:
-    theme: cosmo
+    theme: lux  # cosmo
     toc: true
     toc-depth: 3
     code-fold: false
