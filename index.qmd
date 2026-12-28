@@ -1,38 +1,40 @@
 ---
-title: "Home"
+title: "Public Policy Analytics Portfolio"
+subtitle: "CPLN 5920 / MUSA 5080 · Spring 2027"
 ---
 
-# YOUR NAME HERE {#welcome}
+## Welcome!
 
-<!-- CHANGE THIS: replace with your own name above -->
+I'm Jasmine Siyu Wu, and this is my demonstration
+portfolio for Public Policy Analytics at the
+University of Pennsylvania.
 
-Welcome to my portfolio for **CPLN 5920 / MUSA 5080: Public Policy Analytics** 
-at the University of Pennsylvania.
+Throughout the semester, you will build your own
+portfolio documenting your learning, analytical
+work, and applications of data science to public
+policy. This website provides an example of what
+that process can look like.
 
-This portfolio documents my weekly notes, course assignments, 
-and a final project applying data analysis to
-urban policy questions
+## About the Course
 
-
-
-## About Me
-
-<!-- CHANGE THIS: two or three sentences about yourself -->
-
-I am a [YOUR PROGRAM] student at the University of Pennsylvania.
-My background is in [YOUR BACKGROUND], and my interests include
-[YOUR INTERESTS].
-
+We explore how spatial analysis, statistical modeling, and data science
+can inform public-sector decision-making, with
+particular attention to model performance,
+uncertainty, accountability, and equity.
 
 ## What You'll Find Here
 
 - **[Weekly Notes](weekly-notes/index.qmd)** — what I'm learning each week
-- **[Assignments](assignments/index.qmd)** — analyses completed for the course
+- **[Assignments](assignments/index.qmd)** —  examples of analysis and data
+  communication using R and Quarto
 - **[About](about.qmd)** — more background and how to reach me
 
 ## Get in Touch
 
 <!-- CHANGE THIS -->
 
-- Email: your-email@upenn.edu
-- GitHub: [@your-username](https://github.com/your-username)
+- [Email](mailto:jsiyuwu@design.upenn.edu)
+- [Personal Website](https://jasmine-siyu-wu.github.io/)
+- [GitHub](https://github.com/jasmine-siyu-wu)
+
+

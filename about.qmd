@@ -3,37 +3,39 @@ title: "About Me"
 ---
 
 
-## Background
+## Hi, I'm Jasmine!
 
-<!-- Replace with your own introduction -->
+I am a Ph.D. candidate in City and Regional
+Planning at the University of Pennsylvania,
+where I am also pursuing a master's degree in
+Statistics and Data Science.
 
-Write a few paragraphs about yourself, your academic and professional background,
-your research interests, and what you hope to learn in this course.
-
-
-## Interests
-
-<!-- Update with your own interests -->
-
-- [Research or policy interest]
-- [Analytical or methodological interest]
-- [Professional interest]
+My research lies at the intersection of
+transportation planning, public health, and
+spatial data science. 
 
 
+## My Background
 
-## Technical Skills
+Before beginning my Ph.D., I earned a bachelor's
+degree in GeoDesign from the University of
+Southern California, minoring in Architecture, and a master's degree in
+City Planning from Penn.
 
-<!-- CHANGE THIS: update this through the semester as it becomes true -->
+I enjoy connecting statistical concepts to
+real-world policy questions, and I believe that
+learning data science is as much about asking
+good questions as it is about writing good code (which AI is also good at).
 
-- **Programming & Tools:** R, Quarto, Git
-- **Spatial analysis:** [Add as you learn]
-- **Data:** US Census / ACS via `tidycensus`
+Outside of research and teaching, I am huge fan of jigsaw puzzles (120+ completed),
+knitting, spending time with my dog Panda, and crime stories.
+
+
 
 ## Contact
 
-<!-- Customize these links. Remove any you prefer not to share. -->
 
-- Email: your-email@upenn.edu
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [Your profile](https://www.linkedin.com/)
+- **Email:** [jsiyuwu@design.upenn.edu](mailto:jsiyuwu@design.upenn.edu)
+- **Website:** [My academic website](https://jasmine-siyu-wu.github.io/)
+- **Office hours:** See the course syllabus.
 
